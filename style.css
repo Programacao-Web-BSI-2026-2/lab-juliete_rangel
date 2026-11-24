@@ -1,0 +1,232 @@
+
+/* =================================
+   1. VARIÁVEIS DE CORES
+================================= */
+
+:root {
+    --cor-primaria: #243b64;
+    --cor-fundo: #f3f5f9;
+    --cor-superficie: #ffffff;
+    --cor-texto: #263238;
+    --cor-borda: #dce2ea;
+    --cor-destaque: #dce8fa;
+}
+
+/* =================================
+   2. RESET GLOBAL
+================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* =================================
+   3. LAYOUT GERAL COM CSS GRID
+================================= */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 280px minmax(0, 1fr);
+
+    grid-template-rows: auto 1fr;
+
+    grid-template-areas:
+        "header header"
+        "nav main";
+
+    background-color: var(--cor-fundo);
+
+    color: var(--cor-texto);
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    line-height: 1.6;
+}
+
+/* =================================
+   4. CABEÇALHO
+================================= */
+
+header {
+    grid-area: header;
+
+    background-color: var(--cor-primaria);
+
+    color: var(--cor-superficie);
+
+    padding: 24px 32px;
+
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+/* =================================
+   5. MENU LATERAL
+================================= */
+
+nav {
+    grid-area: nav;
+
+    background-color: var(--cor-superficie);
+
+    padding: 24px;
+
+    border-right: 1px solid var(--cor-borda);
+}
+
+nav h2 {
+    color: var(--cor-primaria);
+
+    font-size: 1.2rem;
+
+    margin-top: 0;
+}
+
+/* Lista principal */
+
+.menu-principal {
+    padding-left: 20px;
+}
+
+nav li {
+    margin-bottom: 12px;
+}
+
+/* Listas aninhadas */
+
+nav ol,
+nav ul ul {
+    padding-left: 24px;
+
+    margin-top: 8px;
+}
+
+/* Links do menu */
+
+nav a {
+    color: var(--cor-texto);
+
+    text-decoration: none;
+
+    display: inline-block;
+
+    padding: 5px 8px;
+
+    border-radius: 5px;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+
+nav a:hover {
+    background-color: var(--cor-destaque);
+
+    color: var(--cor-primaria);
+}
+
+/* Item atual: Início */
+
+.item-atual {
+    display: inline-block;
+
+    background-color: var(--cor-primaria);
+
+    color: var(--cor-superficie);
+
+    font-weight: bold;
+
+    padding: 6px 12px;
+
+    border-radius: 5px;
+}
+
+/* =================================
+   6. CONTEÚDO PRINCIPAL
+================================= */
+
+main {
+    grid-area: main;
+
+    background-color: var(--cor-superficie);
+
+    padding: 32px;
+
+    margin: 24px;
+
+    border: 1px solid var(--cor-borda);
+
+    border-radius: 8px;
+}
+
+main h2 {
+    color: var(--cor-primaria);
+
+    margin-top: 0;
+}
+
+main section {
+    margin-bottom: 28px;
+}
+
+/* Ocultar HR exclusivamente pelo CSS */
+
+hr {
+    display: none;
+}
+
+/* =================================
+   7. RESPONSIVIDADE - MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        grid-template-columns: 1fr;
+
+        grid-template-rows: auto auto 1fr;
+
+        grid-template-areas:
+            "header"
+            "nav"
+            "main";
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        border-right: none;
+
+        border-bottom: 1px solid var(--cor-borda);
+
+        padding: 20px;
+    }
+
+    main {
+        margin: 16px;
+
+        padding: 20px;
+    }
+
+}
