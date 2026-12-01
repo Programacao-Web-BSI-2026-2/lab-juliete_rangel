@@ -1,1 +1,1 @@
-
+<script defer src="app.js"></script>
