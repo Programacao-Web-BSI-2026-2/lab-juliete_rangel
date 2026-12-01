@@ -1,1 +1,66 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Compras</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Lista de Compras</h1>
+        <p>Controle suas compras com limite de R$ 100,00.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Adicionar produto</h2>
+
+            <label for="nome">Nome do item:</label>
+            <input type="text" id="nome" placeholder="Digite o nome">
+
+            <label for="preco">Preço unitário (R$):</label>
+            <input type="number" id="preco" placeholder="Digite o preço" step="0.01">
+
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" value="1" min="1" placeholder="Qtd">
+
+            <p id="mensagem"></p>
+
+            <div>
+                <button type="button" id="btn-adicionar">Adicionar</button>
+                <button type="button" id="btn-desfazer">Desfazer último</button>
+                <button type="button" id="btn-limpar">Limpar tudo</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Minha lista de compras</h2>
+
+            <ul id="lista"></ul>
+        </section>
+
+        <section>
+            <h2>Resumo do orçamento</h2>
+
+            <p>Quantidade de itens: <strong id="qtd-itens">0</strong></p>
+
+            <p>Total: <strong id="total">R$ 0.00</strong></p>
+
+            <p>Saldo restante: <strong id="saldo">R$ 100.00</strong></p>
+
+            <p id="status-orcamento">Dentro do orçamento</p>
+
+            <p id="desconto"></p>
+        </section>
+
+    </main>
+
+</body>
+</html>
