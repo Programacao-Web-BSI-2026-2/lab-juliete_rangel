@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -18,7 +19,7 @@
 
     <main>
 
-        <section>
+        <section class="formulario">
             <h2>Adicionar produto</h2>
 
             <label for="nome">Nome do item:</label>
@@ -30,7 +31,15 @@
             <label for="quantidade">Quantidade:</label>
             <input type="number" id="quantidade" value="1" min="1" placeholder="Qtd">
 
-            <p id="mensagem"></p>
+            <input
+                type="text"
+                id="categoria"
+                aria-label="Categoria do item"
+                placeholder="Categoria (opcional, ex: Mercearia)"
+                autocomplete="off"
+            >
+
+            <p id="mensagem" role="status" aria-live="polite"></p>
 
             <div>
                 <button type="button" id="btn-adicionar">Adicionar</button>
@@ -45,7 +54,7 @@
             <ul id="lista"></ul>
         </section>
 
-        <section>
+        <section class="resumo">
             <h2>Resumo do orçamento</h2>
 
             <p>Quantidade de itens: <strong id="qtd-itens">0</strong></p>
