@@ -1,0 +1,184 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #00000020;
+}
+
+h1, h2 {
+    color: #263238;
+    text-align: center;
+}
+
+/* Formulário */
+
+.formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 140px;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #2563eb;
+}
+
+#categoria {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Botões */
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btn-adicionar {
+    background-color: #2563eb;
+}
+
+#btn-adicionar:hover {
+    background-color: #1d4ed8;
+}
+
+#btn-desfazer {
+    background-color: #b45309;
+}
+
+#btn-desfazer:hover {
+    background-color: #92400e;
+}
+
+#btn-limpar {
+    background-color: #dc2626;
+}
+
+#btn-limpar:hover {
+    background-color: #b91c1c;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:focus-visible {
+    outline: 3px solid #333333;
+    outline-offset: 3px;
+}
+
+/* Mensagens da aplicação */
+
+#mensagem {
+    min-height: 24px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Lista de compras */
+
+#lista {
+    list-style: none;
+    padding: 0;
+}
+
+#lista li {
+    background-color: #f1f5f9;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-left: 4px solid #2563eb;
+    overflow-wrap: anywhere;
+}
+
+/* Resumo do orçamento */
+
+.resumo {
+    background-color: #e8f0fe;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+#qtd-itens,
+#total,
+#saldo {
+    font-weight: bold;
+}
+
+#desconto {
+    color: #15803d;
+    font-weight: bold;
+}
+
+#status-orcamento {
+    color: #15803d;
+    font-weight: bold;
+}
+
+/* Alerta de orçamento estourado */
+
+#status-orcamento.alerta {
+    color: #dc2626;
+    background-color: #fee2e2;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .formulario {
+        flex-direction: column;
+    }
+
+    input,
+    #categoria,
+    button {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
