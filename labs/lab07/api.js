@@ -2,7 +2,7 @@
 export class ComprasApi {
 
     constructor() {
-        this.url = "https://jsonplaceholder.typicode.com/endereco-inexistente";
+        this.url = "https://jsonplaceholder.typicode.com/posts";
     }
 
     async listar() {
@@ -41,3 +41,4 @@ export class ComprasApi {
         return await response.json();
     }
 }
+
